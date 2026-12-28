@@ -1,4 +1,2 @@
-# Burnout 5 Decomp
-
-Project to decompile Burnout 5 (Paradise)
-
+# >> Burnout decomp has moved!! <<
+## Burnout Paradise decomp efforts have moved [to this repo](https://github.com/BurnoutDecomp/BP-Decomp_Workflow).
